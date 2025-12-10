@@ -32,7 +32,7 @@
       "id": 5,
       "question": "What payment methods do you accept?",
       "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and Shop Pay. All transactions are secured with 256-bit SSL encryption.",
-      "keywords": ["payment", "pay", "credit card", "paypal", "visa", "mastercard", "method"],
+      "keywords": ["payment", "pay", "credit card", "paypal", "visa", "mastercard", "method", "accept", "option", "options", "type", "types"],
       "category": "payment"
     },
     {

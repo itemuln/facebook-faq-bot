@@ -23,18 +23,21 @@ class FAQMatcher:
         
         # Common word variations and synonyms
         self.synonyms = {
-            'cost': ['price', 'fee', 'charge', 'expense'],
-            'ship': ['deliver', 'send', 'dispatch', 'mail'],
+            'cost': ['price', 'fee', 'charge', 'expense', 'much'],
+            'ship': ['deliver', 'send', 'dispatch', 'mail', 'delivery', 'shipping'],
             'buy': ['purchase', 'order', 'get', 'acquire'],
             'return': ['send back', 'refund', 'exchange'],
             'help': ['support', 'assist', 'service'],
             'broken': ['damaged', 'defective', 'faulty'],
-            'pay': ['payment', 'checkout', 'billing'],
+            'pay': ['payment', 'checkout', 'billing', 'paid'],
             'fast': ['quick', 'express', 'rapid', 'speedy'],
             'slow': ['delayed', 'late', 'stuck'],
             'where': ['location', 'find', 'locate'],
-            'when': ['time', 'date', 'schedule'],
+            'when': ['time', 'date', 'schedule', 'arrive'],
             'how': ['way', 'method', 'process'],
+            'authentic': ['genuine', 'real', 'legitimate', 'original'],
+            'accept': ['take', 'use', 'support'],
+            'method': ['option', 'way', 'type'],
         }
         
         # Common misspellings (simple version)
@@ -43,7 +46,6 @@ class FAQMatcher:
             'recieved': 'received',
             'warrenty': 'warranty',
             'garantee': 'guarantee',
-            'refund': 'refund',
             'shiping': 'shipping',
             'delivry': 'delivery',
         }
