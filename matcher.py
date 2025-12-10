@@ -116,7 +116,15 @@ class FAQMatcher:
         normalized_question = self._normalize_text(faq.get('question', ''))
         question_words = set(normalized_question.split())
         
-        # Combine keywords and question words (keywords have more weight)
+        # Remove common stop words from question words
+        stop_words = {'the', 'a', 'an', 'is', 'are', 'was', 'were', 'be', 'been', 'being', 
+                     'have', 'has', 'had', 'do', 'does', 'did', 'will', 'would', 'should',
+                     'can', 'could', 'may', 'might', 'must', 'shall', 'your', 'you', 'i',
+                     'we', 'they', 'them', 'their', 'our', 'my', 'what', 'when', 'where',
+                     'who', 'which', 'how'}
+        question_words = question_words - stop_words
+        
+        # Combine keywords and filtered question words
         all_faq_words = faq_keywords.union(question_words)
         
         if not all_faq_words:
@@ -124,22 +132,37 @@ class FAQMatcher:
         
         # Count matches considering synonyms
         matches = 0
+        keyword_matches = 0
         for message_word in message_words:
+            # Skip stop words in user message
+            if message_word in stop_words:
+                continue
+                
             # Check direct match
             if message_word in all_faq_words:
                 matches += 1.0
+                # Track if this is a keyword match (not just question word)
+                if message_word in faq_keywords:
+                    keyword_matches += 1.0
             else:
                 # Check synonym matches (with slightly lower weight)
                 word_variations = self._get_word_variations(message_word)
                 for variation in word_variations:
                     if variation in all_faq_words:
                         matches += 0.8
+                        if variation in faq_keywords:
+                            keyword_matches += 0.8
                         break
         
         # Calculate score
         # We use a combination of precision (matches/message_words) 
         # and recall (matches/faq_words)
-        precision = matches / len(message_words)
+        # Filter out stop words from message_words for score calculation
+        filtered_message_words = [w for w in message_words if w not in stop_words]
+        if not filtered_message_words:
+            return 0.0
+            
+        precision = matches / len(filtered_message_words)
         recall = matches / len(all_faq_words)
         
         # F1 score (harmonic mean of precision and recall)
@@ -148,11 +171,10 @@ class FAQMatcher:
         
         score = 2 * (precision * recall) / (precision + recall)
         
-        # Boost score slightly if there are keyword matches (not just question matches)
-        if faq_keywords:
-            keyword_matches = sum(1 for word in message_words if word in faq_keywords)
-            if keyword_matches > 0:
-                score *= 1.1  # 10% boost
+        # Boost score if there are keyword matches (not just question matches)
+        if faq_keywords and keyword_matches > 0:
+            keyword_ratio = keyword_matches / matches if matches > 0 else 0
+            score *= (1.0 + 0.2 * keyword_ratio)  # Up to 20% boost for keyword matches
         
         return min(score, 1.0)  # Cap at 1.0
     
