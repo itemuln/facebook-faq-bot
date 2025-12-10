@@ -1,0 +1,354 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What are your shipping costs?",
+      "answer": "We offer free standard shipping on orders over $50. For orders under $50, shipping costs $5.99 for standard delivery (5-7 business days) and $12.99 for express delivery (2-3 business days).",
+      "keywords": ["shipping", "cost", "costs", "delivery", "price", "fee", "charge", "much", "pay", "expensive"],
+      "category": "shipping"
+    },
+    {
+      "id": 2,
+      "question": "How long does delivery take?",
+      "answer": "Standard delivery takes 5-7 business days, while express delivery takes 2-3 business days. International shipping typically takes 10-15 business days depending on the destination.",
+      "keywords": ["delivery", "time", "long", "days", "shipping", "when", "arrive"],
+      "category": "shipping"
+    },
+    {
+      "id": 3,
+      "question": "Do you ship internationally?",
+      "answer": "Yes! We ship to over 100 countries worldwide. International shipping costs vary by location and are calculated at checkout. Please note that customs fees and import duties may apply.",
+      "keywords": ["international", "worldwide", "global", "overseas", "countries", "abroad"],
+      "category": "shipping"
+    },
+    {
+      "id": 4,
+      "question": "Can I track my order?",
+      "answer": "Yes! Once your order ships, you'll receive a tracking number via email. You can use this number to track your package on our website or the carrier's website. It may take 24 hours for tracking information to update.",
+      "keywords": ["track", "tracking", "order", "package", "shipment", "where", "status"],
+      "category": "shipping"
+    },
+    {
+      "id": 5,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and Shop Pay. All transactions are secured with 256-bit SSL encryption.",
+      "keywords": ["payment", "pay", "credit card", "paypal", "visa", "mastercard", "method", "accept", "option", "options", "type", "types"],
+      "category": "payment"
+    },
+    {
+      "id": 6,
+      "question": "Is it safe to use my credit card on your website?",
+      "answer": "Absolutely! We use industry-standard SSL encryption to protect your personal and payment information. We never store your complete credit card details on our servers. All payments are processed through secure payment gateways.",
+      "keywords": ["safe", "secure", "credit card", "payment", "encryption", "security"],
+      "category": "payment"
+    },
+    {
+      "id": 7,
+      "question": "Can I pay cash on delivery?",
+      "answer": "Currently, we only accept online payment methods for security and efficiency reasons. We do not offer cash on delivery at this time.",
+      "keywords": ["cash", "delivery", "cod", "pay", "payment"],
+      "category": "payment"
+    },
+    {
+      "id": 8,
+      "question": "Do you offer installment payments?",
+      "answer": "Yes! We partner with Afterpay and Klarna to offer buy now, pay later options. You can split your purchase into 4 interest-free payments. This option is available at checkout for orders between $35 and $1,000.",
+      "keywords": ["installment", "payment plan", "afterpay", "klarna", "split", "monthly"],
+      "category": "payment"
+    },
+    {
+      "id": 9,
+      "question": "What is your return policy?",
+      "answer": "We offer a 30-day return policy from the date of delivery. Items must be unused, in original packaging, and in resalable condition. To initiate a return, contact our customer service team or use the returns portal on our website.",
+      "keywords": ["return", "policy", "refund", "send back", "exchange"],
+      "category": "returns"
+    },
+    {
+      "id": 10,
+      "question": "How do I return an item?",
+      "answer": "To return an item: 1) Log into your account and go to 'My Orders', 2) Select the item you want to return, 3) Print the prepaid return label, 4) Pack the item securely, 5) Drop it off at any authorized shipping location. You'll receive a refund within 5-7 business days after we receive the item.",
+      "keywords": ["return", "how", "process", "steps", "send back"],
+      "category": "returns"
+    },
+    {
+      "id": 11,
+      "question": "Who pays for return shipping?",
+      "answer": "For defective or incorrect items, we cover return shipping costs. For standard returns or exchanges, there's a $6.99 return shipping fee, which will be deducted from your refund. Returns due to our error are always free.",
+      "keywords": ["return", "shipping", "cost", "fee", "who pays"],
+      "category": "returns"
+    },
+    {
+      "id": 12,
+      "question": "How long does it take to get a refund?",
+      "answer": "Once we receive your returned item, we'll process your refund within 3-5 business days. The refund will be credited to your original payment method. Depending on your bank or credit card company, it may take an additional 5-10 business days to appear in your account.",
+      "keywords": ["refund", "time", "long", "money", "back", "when"],
+      "category": "returns"
+    },
+    {
+      "id": 13,
+      "question": "Can I exchange an item?",
+      "answer": "Yes! If you'd like to exchange an item for a different size or color, please initiate a return and place a new order for the item you want. This ensures you get your preferred item as quickly as possible.",
+      "keywords": ["exchange", "swap", "different", "size", "color"],
+      "category": "returns"
+    },
+    {
+      "id": 14,
+      "question": "What products do you sell?",
+      "answer": "We offer a wide range of premium products including electronics, home goods, fashion accessories, beauty products, and lifestyle items. Visit our website to browse our complete catalog organized by category.",
+      "keywords": ["products", "sell", "items", "catalog", "what", "offer"],
+      "category": "product_info"
+    },
+    {
+      "id": 15,
+      "question": "Are your products authentic?",
+      "answer": "Yes! We guarantee that all our products are 100% authentic and sourced directly from authorized manufacturers and distributors. Every product comes with a certificate of authenticity where applicable.",
+      "keywords": ["authentic", "genuine", "real", "fake", "original", "legitimate"],
+      "category": "product_info"
+    },
+    {
+      "id": 16,
+      "question": "Do you have a size guide?",
+      "answer": "Yes! Each product page includes a detailed size guide. Click on 'Size Guide' near the size selector to view measurements. If you're between sizes, we generally recommend sizing up for a more comfortable fit.",
+      "keywords": ["size", "guide", "chart", "measurements", "fit"],
+      "category": "product_info"
+    },
+    {
+      "id": 17,
+      "question": "Are products available in different colors?",
+      "answer": "Color availability varies by product. All available colors are shown on the product page. If a color is out of stock, you can sign up for restock notifications to be alerted when it becomes available again.",
+      "keywords": ["color", "colours", "available", "options", "shades"],
+      "category": "product_info"
+    },
+    {
+      "id": 18,
+      "question": "Do you restock sold out items?",
+      "answer": "We regularly restock popular items! Click 'Notify Me' on any sold-out product page to receive an email when it's back in stock. Restocking times vary depending on the item and supplier availability.",
+      "keywords": ["restock", "sold out", "out of stock", "available", "inventory"],
+      "category": "product_info"
+    },
+    {
+      "id": 19,
+      "question": "How do I track my order?",
+      "answer": "Log into your account and go to 'My Orders' to see real-time tracking information. You'll also receive tracking updates via email. Use your tracking number on the carrier's website for detailed shipment progress.",
+      "keywords": ["track", "order", "where", "status", "tracking"],
+      "category": "order_tracking"
+    },
+    {
+      "id": 20,
+      "question": "I haven't received a tracking number. What should I do?",
+      "answer": "Tracking numbers are usually sent within 24-48 hours of order placement. Check your spam/junk folder first. If you still haven't received it after 48 hours, please contact our customer service team with your order number.",
+      "keywords": ["tracking", "number", "haven't", "received", "missing"],
+      "category": "order_tracking"
+    },
+    {
+      "id": 21,
+      "question": "My tracking hasn't updated in days. Is something wrong?",
+      "answer": "Don't worry! Tracking information can sometimes have delays in updating, especially during peak seasons or when packages are in transit between facilities. If tracking hasn't updated for more than 5 business days, please contact us.",
+      "keywords": ["tracking", "not updating", "stuck", "delayed", "status"],
+      "category": "order_tracking"
+    },
+    {
+      "id": 22,
+      "question": "Can I change my shipping address after ordering?",
+      "answer": "If your order hasn't shipped yet, we may be able to update the address. Contact our customer service team immediately with your order number and new address. Once shipped, address changes must be made through the carrier.",
+      "keywords": ["change", "address", "shipping", "modify", "update"],
+      "category": "order_tracking"
+    },
+    {
+      "id": 23,
+      "question": "How can I contact customer service?",
+      "answer": "You can reach us via: Email: support@example.com (24-hour response time), Phone: 1-800-123-4567 (Mon-Fri 9AM-6PM EST), Live Chat: Available on our website during business hours, or Social Media: Message us on Facebook or Instagram.",
+      "keywords": ["contact", "customer service", "support", "help", "reach", "email", "phone"],
+      "category": "contact"
+    },
+    {
+      "id": 24,
+      "question": "What are your business hours?",
+      "answer": "Our customer service team is available Monday through Friday, 9:00 AM to 6:00 PM EST. Our online store is open 24/7 for shopping. Email inquiries are answered within 24 hours, even on weekends.",
+      "keywords": ["hours", "open", "time", "when", "business", "available"],
+      "category": "contact"
+    },
+    {
+      "id": 25,
+      "question": "Do you have a physical store?",
+      "answer": "We're currently an online-only retailer, which allows us to offer competitive prices and a wider selection. However, we're exploring physical retail locations and will announce any openings on our website and social media.",
+      "keywords": ["store", "physical", "location", "shop", "retail", "visit"],
+      "category": "contact"
+    },
+    {
+      "id": 26,
+      "question": "How do I create an account?",
+      "answer": "Click 'Sign Up' in the top right corner of our website. Enter your email and create a password, or sign up using your Google or Facebook account. Having an account allows you to track orders, save favorites, and checkout faster.",
+      "keywords": ["account", "create", "sign up", "register", "new"],
+      "category": "account"
+    },
+    {
+      "id": 27,
+      "question": "I forgot my password. How do I reset it?",
+      "answer": "Click 'Forgot Password' on the login page. Enter your email address and we'll send you a password reset link. Check your spam folder if you don't receive it within a few minutes. The link expires after 24 hours.",
+      "keywords": ["password", "forgot", "reset", "recover", "lost"],
+      "category": "account"
+    },
+    {
+      "id": 28,
+      "question": "Can I change my email address?",
+      "answer": "Yes! Log into your account, go to 'Account Settings', and click 'Edit' next to your email address. Enter your new email and confirm with your password. You'll receive a verification email at your new address.",
+      "keywords": ["email", "change", "update", "modify", "address"],
+      "category": "account"
+    },
+    {
+      "id": 29,
+      "question": "How do I delete my account?",
+      "answer": "We're sorry to see you go! To delete your account, email our customer service team at support@example.com with 'Delete Account' in the subject line. We'll process your request within 48 hours. Note that this action is permanent and cannot be undone.",
+      "keywords": ["delete", "account", "remove", "close", "cancel"],
+      "category": "account"
+    },
+    {
+      "id": 30,
+      "question": "Do you offer warranties on products?",
+      "answer": "Yes! All electronics come with a 1-year manufacturer's warranty covering defects in materials and workmanship. Other products have varying warranty terms listed on their product pages. Keep your receipt for warranty claims.",
+      "keywords": ["warranty", "guarantee", "coverage", "protection"],
+      "category": "warranty"
+    },
+    {
+      "id": 31,
+      "question": "How do I make a warranty claim?",
+      "answer": "To file a warranty claim: 1) Contact customer service with your order number and photos of the defect, 2) We'll review and approve eligible claims within 48 hours, 3) Follow the instructions provided to return or repair the item.",
+      "keywords": ["warranty", "claim", "file", "defect", "broken"],
+      "category": "warranty"
+    },
+    {
+      "id": 32,
+      "question": "Do you have any current promotions or sales?",
+      "answer": "Check our 'Sales' section for current promotions! We also send exclusive deals to email subscribers. Sign up for our newsletter to get 10% off your first order and be the first to know about flash sales and special offers.",
+      "keywords": ["sale", "promotion", "discount", "deal", "offer", "coupon"],
+      "category": "discounts"
+    },
+    {
+      "id": 33,
+      "question": "How do I use a promo code?",
+      "answer": "Enter your promo code in the 'Discount Code' field at checkout before completing your purchase. Click 'Apply' and the discount will be reflected in your order total. Note that promo codes cannot be combined with other offers unless specified.",
+      "keywords": ["promo", "code", "coupon", "discount", "use", "apply"],
+      "category": "discounts"
+    },
+    {
+      "id": 34,
+      "question": "Do you have a loyalty program?",
+      "answer": "Yes! Our Rewards Program gives you 1 point for every dollar spent. Earn rewards like free shipping, birthday discounts, and exclusive access to sales. Points can be redeemed for discounts on future purchases. Join free by creating an account!",
+      "keywords": ["loyalty", "rewards", "points", "program", "membership"],
+      "category": "discounts"
+    },
+    {
+      "id": 35,
+      "question": "Do you offer student discounts?",
+      "answer": "Yes! Students get 15% off with verification through Student Beans or UNiDAYS. Verify your student status at checkout to apply the discount. This discount cannot be combined with other promotional offers.",
+      "keywords": ["student", "discount", "education", "university", "college"],
+      "category": "discounts"
+    },
+    {
+      "id": 36,
+      "question": "What if my item arrives damaged?",
+      "answer": "We're sorry for the inconvenience! Contact us within 48 hours of delivery with photos of the damaged item and packaging. We'll send a replacement immediately or issue a full refund, including return shipping costs.",
+      "keywords": ["damaged", "broken", "defective", "arrived", "problem"],
+      "category": "issues"
+    },
+    {
+      "id": 37,
+      "question": "I received the wrong item. What should I do?",
+      "answer": "We apologize for the error! Contact customer service immediately with your order number and photos of the item received. We'll send the correct item right away and provide a prepaid label to return the wrong item at no cost to you.",
+      "keywords": ["wrong", "incorrect", "mistake", "different", "error"],
+      "category": "issues"
+    },
+    {
+      "id": 38,
+      "question": "My package says delivered but I didn't receive it.",
+      "answer": "First, check with neighbors and household members. Packages are sometimes left in safe locations around your property. If you still can't find it after 24 hours, contact us and we'll file a claim with the carrier and work to resolve the issue.",
+      "keywords": ["delivered", "not received", "missing", "lost", "package"],
+      "category": "issues"
+    },
+    {
+      "id": 39,
+      "question": "Can I cancel my order?",
+      "answer": "Orders can be cancelled within 1 hour of placement by contacting customer service immediately. After that, orders enter processing and cannot be cancelled, but you can return the item once it arrives following our standard return policy.",
+      "keywords": ["cancel", "order", "stop", "remove"],
+      "category": "orders"
+    },
+    {
+      "id": 40,
+      "question": "Can I modify my order after placing it?",
+      "answer": "Orders can be modified within 1 hour of placement. Contact customer service immediately with your order number and the changes needed. After 1 hour, orders cannot be changed as they enter our fulfillment process.",
+      "keywords": ["modify", "change", "edit", "order", "update"],
+      "category": "orders"
+    },
+    {
+      "id": 41,
+      "question": "Do you offer gift wrapping?",
+      "answer": "Yes! Gift wrapping is available for $5.99 per item at checkout. We'll wrap your item in elegant paper with a ribbon and include a personalized gift message. Gift receipts (without prices) are included automatically.",
+      "keywords": ["gift", "wrap", "wrapping", "present", "package"],
+      "category": "orders"
+    },
+    {
+      "id": 42,
+      "question": "Can I add a gift message?",
+      "answer": "Absolutely! During checkout, select 'Add Gift Message' and type your personalized message (up to 250 characters). Your message will be printed on a card and included with the order. This service is completely free!",
+      "keywords": ["gift", "message", "note", "card", "personalize"],
+      "category": "orders"
+    },
+    {
+      "id": 43,
+      "question": "Do you price match?",
+      "answer": "Yes! We offer price matching for identical items from authorized retailers. Submit a price match request within 7 days of purchase with proof of the lower price. The item must be in stock at both locations. Some exclusions apply.",
+      "keywords": ["price", "match", "competitor", "cheaper", "lower"],
+      "category": "pricing"
+    },
+    {
+      "id": 44,
+      "question": "Why did the price change after I added it to my cart?",
+      "answer": "Prices are subject to change until checkout is complete. If you see a different price, it may be due to: expired promotions, updated pricing, regional pricing differences, or items going on/off sale. Prices are locked once your order is confirmed.",
+      "keywords": ["price", "changed", "different", "cart"],
+      "category": "pricing"
+    },
+    {
+      "id": 45,
+      "question": "Do you charge sales tax?",
+      "answer": "Yes, sales tax is charged based on your shipping address and local tax regulations. The exact tax amount will be calculated and displayed at checkout before you complete your purchase.",
+      "keywords": ["tax", "sales tax", "charge", "fee"],
+      "category": "pricing"
+    },
+    {
+      "id": 46,
+      "question": "Are there any hidden fees?",
+      "answer": "No hidden fees! The total shown at checkout includes the product price, shipping cost, and applicable taxes. For international orders, you may be responsible for customs duties and import fees charged by your country.",
+      "keywords": ["hidden", "fees", "additional", "extra", "charges"],
+      "category": "pricing"
+    },
+    {
+      "id": 47,
+      "question": "Do you offer bulk or wholesale pricing?",
+      "answer": "Yes! We offer special pricing for bulk orders over 50 units. Contact our B2B sales team at wholesale@example.com with details about the products you're interested in. We'll provide a custom quote within 48 hours.",
+      "keywords": ["bulk", "wholesale", "quantity", "large order", "business"],
+      "category": "pricing"
+    },
+    {
+      "id": 48,
+      "question": "How do I leave a product review?",
+      "answer": "Log into your account, go to 'My Orders', find the product you want to review, and click 'Write a Review'. Share your experience and rate the product from 1-5 stars. Reviews are moderated and typically appear within 24 hours.",
+      "keywords": ["review", "rating", "feedback", "comment", "write"],
+      "category": "reviews"
+    },
+    {
+      "id": 49,
+      "question": "Can I edit or delete my review?",
+      "answer": "Yes! Log into your account, go to 'My Reviews', and click 'Edit' or 'Delete' next to the review you want to change. Edited reviews are re-moderated before being published again.",
+      "keywords": ["edit", "delete", "review", "change", "remove"],
+      "category": "reviews"
+    },
+    {
+      "id": 50,
+      "question": "Is my personal information secure?",
+      "answer": "Yes! We take your privacy seriously. We use industry-standard SSL encryption, never sell your data to third parties, and comply with all privacy regulations including GDPR and CCPA. Read our Privacy Policy for complete details on how we protect your information.",
+      "keywords": ["security", "privacy", "personal", "information", "data", "safe", "secure"],
+      "category": "privacy"
+    }
+  ]
+}
