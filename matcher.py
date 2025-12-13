@@ -235,7 +235,6 @@ class FAQMatcher:
 "6.Хүргэлтээр авч болох уу?\n"
 "7.Төлбөрөө яаж төлөх вэ?\n"
 "8.Би админд хандаж мэдэгдэл үлдээмээр байна.\n"
-"Write to Ikh Mandal"
         )
     
     def get_multiple_matches(self, user_message: str, top_n: int = 3) -> List[Tuple[Dict, float]]:
