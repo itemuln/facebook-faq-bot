@@ -226,11 +226,13 @@ class FAQMatcher:
         
         # Fallback response
         return (
-            "I'm sorry, I couldn't find an answer to your question. "
-            "Please contact our customer service team for assistance:\n\n"
-            "📧 Email: support@example.com\n"
-            "📞 Phone: 1-800-123-4567 (Mon-Fri 9AM-6PM EST)\n"
-            "💬 Live Chat: Available on our website"
+            "KoreaBox.mn сайт нь Солонгос улсаас дараах 3 төрлийн захиалгын үйлчилгээ үзүүлдэг онлайн худалдааны сайт юм.\n"
+            "Линк захиалга\n\n"
+            "Best 50 захиалга\n"
+            "Манай сайтаас санал болгож буй Солонгос улсад хамгийн их борлуулалттай, шилдэг бараануудыг захиалгаар нийлүүлэх үйлчилгээ.\n"
+            "Live захиалга\n"
+            "Манай сайт Солонгосын алдартай худалдааны төв, их дэлгүүрүүдээс шууд live худалдаагаар хямдралтай бараануудыг захиалгаар нийлүүлж өгнө.\n"
+            "📌 Та KoreaBox.mn сайтын талаар илүү дэлгэрэнгүй бүх төрлийн мэдээллийг нүүр хуудаснаас авна уу."
         )
     
     def get_multiple_matches(self, user_message: str, top_n: int = 3) -> List[Tuple[Dict, float]]:
